@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WhatsApp Web Clone</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-[#F6F1E8]">
+
+  
+  <header class="p-6 flex items-center space-x-3">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" 
+         class="w-8" alt="logo" />
+    <h1 class="text-2xl font-semibold text-green-600">WhatsApp</h1>
+  </header>
+
+  <main class="flex flex-col items-center w-full px-4">
+
+    
+    <div class="w-full max-w-4xl bg-white shadow rounded-xl p-6 flex justify-between items-center border border-black">
+      <div class="flex items-center space-x-4">
+        <div class="p-3 bg-green-100 rounded-xl border border-black">
+          📞
+        </div>
+        <div>
+          <h2 class="font-semibold text-lg">Download WhatsApp for Windows</h2>
+          <p class="text-gray-600 text-sm">
+            Make calls, share your screen and get a faster experience when you download the Windows app.
+          </p>
+        </div>
+      </div>
+
+      <button class="bg-green-500 hover:bg-green-600 text-white font-semibold px-6 py-2 rounded-full border border-black">
+        Download
+      </button>
+    </div>
+
+
+  
+    <div class="mt-6 w-full max-w-4xl bg-white shadow rounded-xl p-10 border border-black">
+      <h2 class="text-3xl font-semibold mb-6">Steps to log in</h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+
+        <div>
+          <ol class="space-y-6 text-lg">
+
+            <li class="flex items-start gap-4">
+              <span class="w-8 h-8 flex items-center justify-center rounded-full border border-black">
+                1
+              </span>
+              Open WhatsApp on your phone
+            </li>
+
+            <li class="flex items-start gap-4">
+              <span class="w-8 h-8 flex items-center justify-center rounded-full border border-black">
+                2
+              </span>
+              On Android tap Menu ⋮ On iPhone tap Settings ⚙️
+            </li>
+
+            <li class="flex items-start gap-4">
+              <span class="w-8 h-8 flex items-center justify-center rounded-full border border-black">
+                3
+              </span>
+              Tap Linked devices, then Link device
+            </li>
+
+            <li class="flex items-start gap-4">
+              <span class="w-8 h-8 flex items-center justify-center rounded-full border border-black">
+                4
+              </span>
+              Scan the QR code to confirm
+            </li>
+
+          </ol>
+
+        
+          <label class="flex items-center mt-6 space-x-2 cursor-pointer">
+            <input type="checkbox" checked class="w-5 h-5 border border-black" />
+            <span>Stay logged in on this browser</span>
+          </label>
+
+         
+        </div>
+
+     <!-- for QR code -->
+<div class="flex flex-col justify-center items-center">
+  <div class="p-4 rounded-xl shadow border border-black">
+    <img src="download.png" alt="QR Code" class="w-64 h-64 rounded-lg">
+  </div>
+  <a href="https://hackertyper.com/" class="inline-block mt-6 text-green-600 text-lg">
+    Log in with phone number →
+  </a>
+</div>
+
+          
+         
+
+      </div>
+    </div>
+
+  </main>
+
+</body>
+</html>
